@@ -1,37 +1,48 @@
-# Canadian Hispanic–Latin American Virtual Museum
+# Canadian Hispanic–Latin American Virtual Museum — Website Concept
 
-A cultural and educational website concept built with **HTML, CSS, and JavaScript**.  
-Designed to preserve, celebrate, and showcase the history and heritage of Hispanic–Latin American communities in Canada through a modern, interactive platform.
+A cultural and educational website concept built with **HTML, CSS, and JavaScript**.
 
-👉 **[View Live Site](https://kyla-zeit.github.io/chlavm/)**
+> **Portfolio concept:** This is an independent front-end concept, not the official Canadian Hispanic–Latin American Virtual Museum website, and it is not affiliated with or endorsed by the museum. The newsletter form is a demonstration and does not send or store information. Team photos were not included in this repository, so the museum logo is shown as a placeholder. For the official site, visit [chlavm.ca](https://www.chlavm.ca/).
 
----
+**[View the live demo](https://kyla-zeit.github.io/chlavm/)**
 
-## 🚀 Features
-- Fully responsive design for desktop, tablet, and mobile  
-- Hero sections with modern layouts and typography  
-- Smooth navigation and user-friendly interface  
-- Organized project structure (HTML, CSS, JS separated)  
-- Ready-to-deploy with GitHub Pages  
+## What is included
 
----
+- Five static pages: home, history, mission and vision, press room, and team members
+- Responsive layout for desktop, tablet, and mobile, using Bootstrap 5 and AOS from CDNs
+- Hero sections, exhibit cards, a team directory, and a demonstration newsletter form
 
-## 📂 Project Structure
-canadian-hispanic-latin-american-virtual-museum/  
-│── assets/        # Images, icons, media files  
-│── index.html     # Main landing page  
-│── styles.css     # Global stylesheet  
-│── script.js      # JavaScript functionality  
+## Project structure
 
----
+```text
+chlavm/
+├── assets/            # images and icons used by the pages
+├── original_assets/   # source images collected for the concept
+├── index.html         # home page
+├── history.html
+├── mission-vision.html
+├── press-room.html
+├── team-members.html
+├── styles.css         # global stylesheet
+└── script.js          # menu, animation, and team data behaviour
+```
 
-## 🛠️ Tech Stack
-- **HTML5** – Structure and semantic markup  
-- **CSS3** – Styling, layout, and responsive design  
-- **JavaScript (ES6)** – Interactivity and dynamic features  
+## Run locally
 
----
+No build step or dependencies are required, although the pages load Bootstrap, AOS, and fonts from CDNs, so an internet connection is needed for full styling. Serve the folder with any static file server, for example:
 
-## 🌐 Deployment
-Deployed using **GitHub Pages**.  
-Access it here → [https://kyla-zeit.github.io/chlavm]
+```bash
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000/`.
+
+## Deployment
+
+The live demo is deployed with GitHub Pages from the `main` branch:
+
+https://kyla-zeit.github.io/chlavm/
+
+## Licence
+
+No licence is granted for reuse of this code or content. The museum's name, logo, photographs, and content belong to their respective owners.
