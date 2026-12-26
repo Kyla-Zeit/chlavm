@@ -104,145 +104,145 @@ const teamBios = {
   "elvira-sanchez-de-malicki": {
     name: "Elvira Sanchez De Malicki",
     role: "President, Executive Director",
-    img: "assets/team/elvira-sanchez-de-malicki.jpg",
+    img: "assets/logo.png",
     bio: `Elvira is the visionary leader behind the Canadian Hispanic–Latin American Virtual Museum. With decades of experience in community advocacy and cultural preservation, she serves as President and Executive Director, guiding the organization’s mission and growth.`
   },
   "rosario-gomez": {
     name: "Dr. Rosario Gomez",
     role: "Treasurer",
-    img: "assets/team/rosario-gomez.jpg",
+    img: "assets/logo.png",
     bio: `Dr. Gomez oversees financial stewardship for the organization and brings a background in academia and nonprofit management to the board.`
   },
   "monique-forster": {
     name: "Monique Forster",
     role: "Director CHC, History, Statistics",
-    img: "assets/team/monique-forster.jpg",
+    img: "assets/logo.png",
     bio: `Monique leads the history and statistics division, championing research into Hispanic and Latin American communities in Canada.`
   },
   "eldy-ampuero": {
     name: "Eldy Ampuero",
     role: "Secretary-General",
-    img: "assets/team/eldy-ampuero.jpg",
+    img: "assets/logo.png",
     bio: `Eldy manages communications and ensures the smooth operation of the board’s strategic initiatives as Secretary-General.`
   },
   "carlos-paz-soldan": {
     name: "Carlos Paz Soldan",
     role: "Chief Technology Officer",
-    img: "assets/team/carlos-paz-soldan.jpg",
+    img: "assets/logo.png",
     bio: `Carlos oversees all tech at the museum, with a background in systems engineering and a passion for digital storytelling and interactive platforms. He leads development and ensures technical excellence across all museum digital projects.`
   },
   "keram-malicki-sanchez": {
     name: "Keram Malicki Sanchez",
     role: "Lead Experience Designer",
-    img: "assets/team/keram-malicki-sanchez.jpg",
+    img: "assets/logo.png",
     bio: `Keram brings years of multimedia, digital media, and VR expertise to create engaging, immersive visitor experiences for CHLAVM. He has worked on award-winning interactive productions and is a thought leader in XR storytelling.`
   },
   "oswaldo-quiroz": {
     name: "Oswaldo Quiroz",
     role: "Media Director",
-    img: "assets/team/oswaldo-quiroz.jpg",
+    img: "assets/logo.png",
     bio: `Oswaldo directs the museum’s media and communications strategy, overseeing all content production, video, and digital partnerships. He ensures a consistent and impactful narrative across platforms.`
   },
   "silvia-alfaro": {
     name: "Silvia Alfaro",
     role: "Curator of Authors and Books",
-    img: "assets/team/silvia-alfaro.jpg",
+    img: "assets/logo.png",
     bio: `Silvia is a passionate bibliophile dedicated to curating literature and written works from across the Hispanic and Latin American communities. She highlights diverse authors, their stories, and literary traditions within the museum’s digital archive.`
   },
   "zulima-wesso": {
     name: "Zulima Wesso",
     role: "Children's Content Curator",
-    img: "assets/team/zulima-wesso.jpg",
+    img: "assets/logo.png",
     bio: `Zulima develops and selects content designed to inspire and educate young visitors, from storytelling to interactive experiences. Her expertise ensures that younger audiences see themselves reflected in the museum’s collections.`
   },
   "marcela-aranda": {
     name: "Marcela Aranda",
     role: "Folklore Curator",
-    img: "assets/team/marcela-aranda.jpg",
+    img: "assets/logo.png",
     bio: `Marcela is a recognized expert in folklore and traditional arts. She researches and presents folk stories, rituals, and cultural practices, helping preserve and celebrate the intangible heritage of Latin America in Canada.`
   },
   "giovanni-ruiz": {
     name: "Giovanni Ruiz",
     role: "Curator of Musical Instruments",
-    img: "assets/team/giovanni-ruiz.jpg",
+    img: "assets/logo.png",
     bio: `Giovanni is responsible for collecting, cataloguing, and sharing the vibrant history of musical instruments across Hispanic and Latin American cultures. He brings music to life through virtual exhibitions and educational programming.`
   },
   "carla-cassanova": {
     name: "Carla Cassanova",
     role: "Music Curator",
-    img: "assets/team/carla-cassanova.jpg",
+    img: "assets/logo.png",
     bio: `Carla curates the museum’s collection of music, from folk traditions to contemporary genres. She works with musicians and cultural organizations to highlight the soundscape of Hispanic and Latin American life in Canada.`
   },
   "jorge-filmus": {
     name: "Dr. Jorge Filmus",
     role: "Science Curator",
-    img: "assets/team/jorge-filmus.jpg",
+    img: "assets/logo.png",
     bio: `Dr. Filmus brings scientific rigor to the museum, curating content at the intersection of science, discovery, and the Hispanic/Latin American experience. He aims to showcase scientific contributions and promote STEM engagement.`
   },
   "carlos-aranha": {
     name: "Carlos Aranha",
     role: "Art Works Curator",
-    img: "assets/team/carlos-aranha.jpg",
+    img: "assets/logo.png",
     bio: `Carlos leads the museum’s visual arts programming, selecting works by Latin American and Hispanic artists in Canada. His curatorial vision ensures a vibrant, ever-evolving collection of paintings, sculpture, and multimedia art.`
   },
   "mishelle-wehbe": {
     name: "Mishelle Wehbe",
     role: "Director Outreach, Communications",
-    img: "assets/team/mishelle-wehbe.jpg",
+    img: "assets/logo.png",
     bio: `Mishelle directs outreach and communications for the museum’s academic partnerships. She builds bridges with educational institutions, leads community engagement projects, and helps ensure the museum’s work reaches a wide audience in both English and Spanish.`
   },
   "angie-lopez": {
     name: "Angie Lopez",
     role: "Program Liaison",
-    img: "assets/team/angie-lopez.jpg",
+    img: "assets/logo.png",
     bio: `Angie is the vital connector between the museum and its educational partners. As Program Liaison, she coordinates joint projects, supports academic programming, and facilitates student and faculty participation in the museum’s initiatives.`
   },
   "adriana-estrada": {
     name: "Adriana Estrada",
     role: "Administrative and Project Coordinator",
-    img: "assets/team/adriana-estrada.jpg",
+    img: "assets/logo.png",
     bio: `Adriana is responsible for organizing and supporting academic projects, workshops, and special events. Her project management skills help keep complex programs on track and ensure a smooth experience for participants.`
   },
   "youssef-wehbe": {
     name: "Youssef Wehbe",
     role: "Program and Multimedia Specialist",
-    img: "assets/team/youssef-wehbe.jpg",
+    img: "assets/logo.png",
     bio: `Youssef develops and delivers innovative multimedia content for the museum’s academic and educational initiatives. He brings technical know-how and a creative touch to digital projects, helping make learning dynamic and accessible.`
   },
   "fatima-witt": {
     name: "Fatima Witt",
     role: "Communications",
-    img: "assets/team/fatima-witt.jpg",
+    img: "assets/logo.png",
     bio: `Fátima brings international communications experience to the museum, with professional roots in Ecuador, Brazil, the US, and Canada. She is multilingual and active in community engagement, helping the museum connect with audiences in several languages.`
   },
   "lody-campana": {
     name: "Lody Campaña",
     role: "Financial Consultant",
-    img: "assets/team/lody-campana.jpg",
+    img: "assets/logo.png",
     bio: `Lody supports the museum’s financial operations, offering guidance on budgeting, reporting, and compliance. Her consulting ensures resources are managed responsibly and transparently for all programs and initiatives.`
   },
   "francisco-berrio": {
     name: "Francisco Berrio",
     role: "Project Manager",
-    img: "assets/team/francisco-berrio.jpg",
+    img: "assets/logo.png",
     bio: `Francisco coordinates key projects and operational logistics for the museum. He works across teams to support events, partnerships, and day-to-day operations, ensuring that everything runs smoothly.`
   },
   "marek-malicki": {
     name: "Marek S. Malicki",
     role: "Legal Counsel",
-    img: "assets/team/marek-malicki.jpg",
+    img: "assets/logo.png",
     bio: `Marek is the museum’s legal advisor, providing counsel on governance, policy, and regulatory matters. His legal expertise helps protect the interests and integrity of the museum and its community.`
   },
   "alfredo-tinajero": {
     name: "Dr. Alfredo Tinajero",
     role: "Research and Development",
-    img: "assets/team/alfredo-tinajero.jpg",
+    img: "assets/logo.png",
     bio: `Dr. Tinajero leads research and development for the museum, working on new programs, evaluation, and knowledge mobilization. He brings a deep academic background and passion for innovation in community-based work.`
   },
   "daniela-casares": {
     name: "Daniela Casares",
     role: "Marketing Student",
-    img: "assets/team/daniela-casares.jpg",
+    img: "assets/logo.png",
     bio: `Daniela supports the museum as a marketing student, contributing new ideas and fresh perspectives. She assists with social media, promotions, and community outreach, helping to keep the museum’s messaging relevant and lively.`
   },
 };
